@@ -1,12 +1,12 @@
 # py-pictures-garage
 
-![Platform](https://img.shields.io/badge/platform-Desktop-blue?style=for-the-badge)
-![Language](https://img.shields.io/badge/language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![GUI](https://img.shields.io/badge/GUI-PyQt5-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![Vision](https://img.shields.io/badge/vision-OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Math](https://img.shields.io/badge/math-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Effects](https://img.shields.io/badge/effects-12%20Artistic-orange?style=for-the-badge)
-![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)
+![Platform](https://img.shields.io/badge/platform-Desktop-blue.svg?style=flat)
+![Language](https://img.shields.io/badge/language-Python-3776AB.svg?style=flat&logo=python&logoColor=white)
+![GUI](https://img.shields.io/badge/GUI-PyQt5-41CD52.svg?style=flat&logo=qt&logoColor=white)
+![Vision](https://img.shields.io/badge/vision-OpenCV-5C3EE8.svg?style=flat&logo=opencv&logoColor=white)
+![Math](https://img.shields.io/badge/math-NumPy-013243.svg?style=flat&logo=numpy&logoColor=white)
+![Effects](https://img.shields.io/badge/effects-12%20Artistic-orange.svg?style=flat)
+![License](https://img.shields.io/badge/license-MIT-green.svg?style=flat)
 
 ## About
 
